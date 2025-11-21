@@ -1,0 +1,227 @@
+# parent composite track
+track InduceSeq
+compositeTrack on
+shortLabel InduceSeq
+longLabel InduceSeq bigWig collection (release v1.0)
+type bigWig
+visibility full
+noInherit on
+container multiWig
+maxHeightPixels 100:32:8
+priority 1
+
+track t01
+parent InduceSeq
+shortLabel WT_Rep1_S1
+longLabel WT_Rep1_S1
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep1_S1.bw
+autoScale on
+visibility pack
+
+track t02
+parent InduceSeq
+shortLabel WT_Rep1a_S8
+longLabel WT_Rep1a_S8
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep1a_S8.bw
+autoScale on
+visibility pack
+
+track t03
+parent InduceSeq
+shortLabel WT_Rep1b_S9
+longLabel WT_Rep1b_S9
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep1b_S9.bw
+autoScale on
+visibility pack
+
+track t04
+parent InduceSeq
+shortLabel WT_Rep2_S19
+longLabel WT_Rep2_S19
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep2_S19.bw
+autoScale on
+visibility pack
+
+track t05
+parent InduceSeq
+shortLabel WT_Rep3_S10
+longLabel WT_Rep3_S10
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep3_S10.bw
+autoScale on
+visibility pack
+
+track t06
+parent InduceSeq
+shortLabel WT_Rep3_S11
+longLabel WT_Rep3_S11
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep3_S11.bw
+autoScale on
+visibility pack
+
+track t07
+parent InduceSeq
+shortLabel WT_Rep3a_S5
+longLabel WT_Rep3a_S5
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep3a_S5.bw
+autoScale on
+visibility pack
+
+track t08
+parent InduceSeq
+shortLabel WT_EtOH_Rep3a_S2
+longLabel WT_EtOH_Rep3a_S2
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_EtOH_Rep3a_S2.bw
+autoScale on
+visibility pack
+
+track t09
+parent InduceSeq
+shortLabel WT_EtOH_Rep1_S7
+longLabel WT_EtOH_Rep1_S7
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_EtOH_Rep1_S7.bw
+autoScale on
+visibility pack
+
+track t10
+parent InduceSeq
+shortLabel WT_EtOH_Rep2_S20
+longLabel WT_EtOH_Rep2_S20
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_EtOH_Rep2_S20.bw
+autoScale on
+visibility pack
+
+track t11
+parent InduceSeq
+shortLabel WT_EtOH_Rep3_S4
+longLabel WT_EtOH_Rep3_S4
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_EtOH_Rep3_S4.bw
+autoScale on
+visibility pack
+
+track t12
+parent InduceSeq
+shortLabel 53BP1_Rep1_S17_Test4
+longLabel 53BP1_Rep1_S17_Test4
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/53BP1_Rep1_S17_Test4.bw
+autoScale on
+visibility pack
+
+track t13
+parent InduceSeq
+shortLabel 53BP1_Rep2_S24
+longLabel 53BP1_Rep2_S24
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/53BP1_Rep2_S24.bw
+autoScale on
+visibility pack
+
+track t14
+parent InduceSeq
+shortLabel 53BP1_Rep3a_S21
+longLabel 53BP1_Rep3a_S21
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/53BP1_Rep3a_S21.bw
+autoScale on
+visibility pack
+
+track t15
+parent InduceSeq
+shortLabel 53BP1_Rep3b_S22
+longLabel 53BP1_Rep3b_S22
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/53BP1_Rep3b_S22.bw
+autoScale on
+visibility pack
+
+track t16
+parent InduceSeq
+shortLabel XRCC4_Rep1_S3
+longLabel XRCC4_Rep1_S3
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep1_S3.bw
+autoScale on
+visibility pack
+
+track t17
+parent InduceSeq
+shortLabel XRCC4_Rep2_S13
+longLabel XRCC4_Rep2_S13
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep2_S13.bw
+autoScale on
+visibility pack
+
+track t18
+parent InduceSeq
+shortLabel XRCC4_Rep2_S23
+longLabel XRCC4_Rep2_S23
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep2_S23.bw
+autoScale on
+visibility pack
+
+track t19
+parent InduceSeq
+shortLabel XRCC4_Rep2a_S15
+longLabel XRCC4_Rep2a_S15
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep2a_S15.bw
+autoScale on
+visibility pack
+
+track t20
+parent InduceSeq
+shortLabel XRCC4_Rep3a_S12
+longLabel XRCC4_Rep3a_S12
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep3a_S12.bw
+autoScale on
+visibility pack
+
+track t21
+parent InduceSeq
+shortLabel XRCC4_Rep3a_S16
+longLabel XRCC4_Rep3a_S16
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep3a_S16.bw
+autoScale on
+visibility pack
+
+track t22
+parent InduceSeq
+shortLabel XRCC4_Rep3b_S14
+longLabel XRCC4_Rep3b_S14
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep3b_S14.bw
+autoScale on
+visibility pack
+
+track t23
+parent InduceSeq
+shortLabel XRCC4_Rep3b_S18
+longLabel XRCC4_Rep3b_S18
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/XRCC4_Rep3b_S18.bw
+autoScale on
+visibility pack
+
+track t24
+parent InduceSeq
+shortLabel WT_Rep3a_S2
+longLabel WT_Rep3a_S2
+type bigWig
+bigDataUrl https://github.com/ibuck30/induceseq_bigwigs3/releases/download/v1.0/WT_Rep3a_S2.bw
+autoScale on
+visibility pack
